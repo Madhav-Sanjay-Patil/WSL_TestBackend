@@ -100,7 +100,7 @@ The server will start at `http://127.0.0.1:5000`.
     - `Admin`: Full system access.
 - **Data Volume**: The system is designed for a small to medium dataset as specified in the assignment.
 
-## Creative Thinking (Brownie Points)
+## Creative Thinking (Extra Things Improved):
 
 Beyond the mandatory requirements, I have implemented several creative features to enhance the "Navigator" experience:
 
