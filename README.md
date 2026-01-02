@@ -59,9 +59,21 @@ A backend navigation engine for a learning platform, designed like a GPS for edu
 
 ### Running the Project
 
+#### Option 1: Standard Python
 ```bash
 python run.py
 ```
+
+#### Option 2: Docker
+1. Build the image:
+   ```bash
+   docker build -t gooru-navigator .
+   ```
+2. Run the container:
+   ```bash
+   docker run -p 5000:5000 --env-file .env gooru-navigator
+   ```
+
 The server will start at `http://127.0.0.1:5000`.
 
 ## API Documentation
@@ -103,3 +115,6 @@ An advanced analytics endpoint for Teachers/Admins that automatically identifies
 
 ### 4. Role-Based Access (Admin)
 While the PDF focused on Learners/Teachers, I've integrated a full **Admin** role capability into the schema and auth logic to support future system-wide management.
+
+### 5. Dockerized Environment
+To make the project "production-ready" and easy to test, I've included a **Dockerfile**. This ensures consistency across different environments and simplifies the deployment process for future developers.
